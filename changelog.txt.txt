@@ -1,0 +1,66 @@
+Version: 1.1.0
+Date: 2026-12-25
+  Changes:
+    - Fixed light sprite-sheet High-Density Press (Base,Light,Shadow,Reflection,Renmnants).
+---------------------------------------------------------------------------------------------------
+Version: 1.0.9
+Date: 2026-12-24
+  Changes:
+    - Fixed position sprite-sheet High-Density Press (Base,Light,Shadow,Reflection,Renmnants).
+---------------------------------------------------------------------------------------------------
+
+Version: 1.0.9
+Date: 2026-12-23
+  Changes:
+    - Adding a new animation glow day and night for recipe new High-Density Press.
+    - Adding a new design sprite-sheet High-Density Press Light Regolith.
+    - Adding a new design image technology High-Density Press.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.8
+Date: 2026-12-23
+  Changes:
+    - Adding a new design sprite-sheet High-Density Press (Base,Light,Shadow,Reflection,Renmnants).
+    - Adding a new design image technology High-Density Press.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.7
+Date: 2026-12-22
+  Changes:
+    - Ceate a new design image icons High-Density Press.
+    - Create a new design image technology High-Density Press.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.6
+Date: 2026-12-17
+  Changes:
+    - Create a new design High-Density Press sketch.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.5
+Date: 2026-12-14
+  Changes:
+    - Fixed image technology start-map-uluma.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.4
+Date: 2026-12-13
+  Changes:
+    - Adding a new animation glow day and night for recipe High-Density Press.
+    - Fixed localization asteroid and name space location.
+    - Fixed image position hydrogen-oxidation.
+    - Adding PlanetsLib for other planet mods.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.4
+Date: 2026-12-10
+  Changes:
+    - Adding a new ambient soundtrack.
+    - Changes in the planet's texture in outer space to a seamless one.
+    - Custom opening and closing sounds for the press have been added.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 2026-12-10
+  Bugfixes:
+    - Fixed missing icon and sprite paths so all graphics load properly.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-12-10
+  Innovations:
+    - Initial release of Uluma Satellite, a rocky moon of Nauvis.
+    - Added Regolith and Rhenium resources, High-Density Press, Agglomeration Science Pack, and Hydrogen Thruster.
+    - Added custom 3D graphics, original soundtrack, and localization for 11 languages.

@@ -1,0 +1,21 @@
+local seconds = 60
+local minutes = 60*seconds
+local space_age_sounds = require("__space-age__.prototypes.entity.sounds")
+local item_sounds = require("__base__.prototypes.item_sounds")
+local space_age_item_sounds = require("__space-age__.prototypes.item_sounds")
+local hit_effects = require("__base__.prototypes.entity.hit-effects")
+
+require("prototypes.categories")
+require("prototypes.item")
+require("prototypes.entity")
+require("prototypes.recipe")
+require("prototypes.technology")
+require("prototypes.fluid")
+require("prototypes.remnants")
+require("prototypes.decoratives")
+require("prototypes.resources")
+require("prototypes.asteroids")
+require("prototypes.planet.planet-map-gen")
+require("prototypes.planet.planet")
+require("prototypes.tiles")
+require("prototypes.sounds")
