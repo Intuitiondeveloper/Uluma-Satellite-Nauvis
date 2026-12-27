@@ -1,3 +1,9 @@
+local menu_simulations = require("menu-simulations.menu-simulations")
+local main_menu = data.raw["utility-constants"]["default"].main_menu_simulations
+
+main_menu.nauvis_uranium_processing = menu_simulations.nauvis_uranium_processing
+main_menu.uluma_press_processing = menu_simulations.uluma_press_processing
+
 
 if data.raw.planet["uluma"] and data.raw.planet["nauvis"] and data.raw.planet["nauvis"].platform_surface_render_parameters then
   data.raw.planet["uluma"].platform_surface_render_parameters = util.table.deepcopy(data.raw.planet["nauvis"].platform_surface_render_parameters)
@@ -24,13 +30,13 @@ if data.raw.planet["uluma"] and data.raw.planet["nauvis"] and data.raw.planet["n
     light_intensity_contrast = 0.3,
     planet_surface =
     {
-      filename = "__uluma-satellite__/graphics/space/uluma.png",
+      filename = "__uluma-satellite-graphics__/graphics/space/uluma.png",
       width = 2048,
       height = 1024
     },
     planet_normal =
     {
-      filename = "__uluma-satellite__/graphics/space/uluma-normal.png",
+      filename = "__uluma-satellite-graphics__/graphics/space/uluma-normal.png",
       width = 2048,
       height = 1024
     }
@@ -215,7 +221,7 @@ if centrifuge and centrifuge.graphics_set then
         animation = {
             layers = {
             {
-            filename = "__uluma-satellite__/graphics/entity/centrifuge/centrifuge-ABC-light.png",
+            filename = "__uluma-satellite-graphics__/graphics/entity/centrifuge/centrifuge-ABC-light.png",
             priority = "high",
             scale = 0.5,
             blend_mode = "additive",
@@ -242,7 +248,7 @@ if high_density_press and high_density_press.graphics_set then
         animation = {
             layers = {
                 {
-                    filename = "__uluma-satellite__/graphics/entity/high-density-press/high-density-press-light-regolith.png",
+                    filename = "__uluma-satellite-graphics__/graphics/entity/high-density-press/high-density-press-light-regolith.png",
                     priority = "high",
                     width = 384,
                     height = 384,

@@ -1,13 +1,14 @@
 {
   "name": "uluma-satellite",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "title": "Uluma",
   "author": "intuition.dev",
   "factorio_version": "2.1",
   "dependencies": [
   "base >= 2.0",
   "space-age >= 2.0",
-  "PlanetsLib >= 1.1.0"
+  "PlanetsLib >= 1.1.0",
+  "uluma-satellite-graphics >= 1.0"
   ],
   "description": "Adds Uluma, a moon of Nauvis, as a new space location rich in regolith and rhenium. Build the High-Density Press (with custom 3D graphics and original audio), forge tungsten-rhenium composites, run high-pressure uranium processing, produce Agglomeration science packs, and unlock metallic hydrogen thrusters.",
   "space_travel_required": true,

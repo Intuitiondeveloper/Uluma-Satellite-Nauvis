@@ -1,11 +1,19 @@
+Version: 1.1.1
+Date: 2026-12-27
+  Changes:
+    - Adding a new menu-simulation High-Density Press and Uluma Satellite.
+    - Fixed light High-Density Press glow in uranium processing.
+---------------------------------------------------------------------------------------------------
 Version: 1.1.0
 Date: 2026-12-25
   Changes:
     - Fixed light sprite-sheet High-Density Press (Base,Light,Shadow,Reflection,Renmnants).
+    - Fixed upload graphics content in mods uluma-satellite-graphics.
 ---------------------------------------------------------------------------------------------------
 Version: 1.0.9
 Date: 2026-12-24
-  Changes:
+    Changes:
+    - Adding a new location graphics in mods uluma-satellite-graphics 1.0.
     - Fixed position sprite-sheet High-Density Press (Base,Light,Shadow,Reflection,Renmnants).
 ---------------------------------------------------------------------------------------------------
 

@@ -12,7 +12,7 @@ data:extend({
     auto_recycle = false,
     categories = { "uluma-high-pressure" },
     crafting_machine_tint = {
-    primary = { r = 0, g = 1, b = 0, a = 1.0 }
+    primary = { r = 0, g = 0.5, b = 0, a = 1.0 }
     },
     ingredients = {
       { type = "item", name = "uranium-ore", amount = 10 }
@@ -47,7 +47,7 @@ data:extend({
     auto_recycle = false,
     categories = { "uluma-high-pressure" },
 	crafting_machine_tint = {
-    primary = { r = 0, g = 1, b = 0, a = 1.0 }
+    primary = { r = 0, g = 0.5, b = 0, a = 1.0 }
     },
     icon = "__uluma-satellite__/graphics/icons/press-kovarex-enrichment-process.png",
     icon_size = 64,
@@ -74,7 +74,7 @@ data:extend({
     auto_recycle = false,
     categories = { "uluma-high-pressure" },
 	crafting_machine_tint = {
-    primary = { r = 0, g = 1, b = 0, a = 1.0 }
+    primary = { r = 0, g = 0.5, b = 0, a = 1.0 }
     },
     ingredients = {
       { type = "item", name = "depleted-uranium-fuel-cell", amount = 5 }

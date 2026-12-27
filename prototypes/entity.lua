@@ -205,7 +205,7 @@ data:extend({
     dying_explosion = "thruster-explosion",
     graphics_set =
     {
-      animation = util.sprite_load("__uluma-satellite__/graphics/entity/thruster/thruster",
+      animation = util.sprite_load("__uluma-satellite__/prototypes/thruster/thruster",
                   {
                     animation_speed = 0.5,
                     frame_count = 64,
@@ -214,7 +214,7 @@ data:extend({
                   }),
 
       integration_patch_render_layer = "floor",
-      integration_patch = util.sprite_load("__uluma-satellite__/graphics/entity/thruster/thruster-bckg",
+      integration_patch = util.sprite_load("__uluma-satellite__/prototypes/thruster/thruster-bckg",
                           {
                             scale = 0.5,
                             shift = { 0, 3 }
@@ -276,7 +276,7 @@ data:extend({
         },
         {
           fadeout = true,
-          animation = util.sprite_load("__uluma-satellite__/graphics/entity/thruster/thruster-light",
+          animation = util.sprite_load("__uluma-satellite__/prototypes/thruster/thruster-light",
                       {
                         animation_speed = 0.5,
                         frame_count = 64,
