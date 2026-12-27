@@ -4,4 +4,4 @@ Uluma Satellite Nauvis is a mod for Factorio: Space Age. It is available on the 
 
 ---
 
-![high-density-press animation gif](https://raw.githubusercontent.com/Intuitiondeveloper/uluma-satellite_1.1.1/blob/main/images/animation-1.gif).
+![high-density-press animation](https://raw.githubusercontent.com/uluma-satellite_1.1.1/images/animation-1.gif).
