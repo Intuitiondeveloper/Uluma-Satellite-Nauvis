@@ -2,6 +2,7 @@ Version: 1.1.1
 Date: 2026-12-27
   Changes:
     - Adding a new menu-simulation High-Density Press and Uluma Satellite.
+    - Adding a new README.md High-Density Press gif work-glow.
     - Fixed light High-Density Press glow in uranium processing.
 ---------------------------------------------------------------------------------------------------
 Version: 1.1.0
